@@ -1,0 +1,50 @@
+body {
+  font-size:20px;
+  margin: 0 10%;
+}
+
+.sumber {
+  overflow:auto;
+  font-size:10px;
+  text-align:left;
+}
+.sumber a {
+  font-size:5px;
+}
+
+#navbar * {
+  color:white;
+}
+#header a:hover {
+  background-color: #7bb33a
+}
+
+#footer {
+  text-align:left;
+  background-color:#8bc34a;
+  margin-top:50px;
+  position:absolute;
+  text-align:left;
+  width:100%;
+  left:0;
+}
+#footer a {
+  color:#fff;
+}
+
+.var {
+  display:inline-block;
+  width:max-content;
+  min-width:100px;
+  background-color:#ddd;
+}
+.disguised_link {
+  color:#000;
+  text-decoration:none;
+}
+.child_right_align {
+  text-align:right;
+}
+.space-10 * {
+  margin-bottom:10px;
+}
